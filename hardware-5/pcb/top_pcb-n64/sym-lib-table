@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name "!OSCR")(type "KiCad")(uri "${KIPRJMOD}/../.symbols/!OSCR.kicad_sym")(options "")(descr "OSCR Symbols"))
+  (lib (name "!OSCRMisc") (type "KiCad") (uri "${KIPRJMOD}/../.symbols/!OSCRMisc.kicad_sym") (options "") (descr "OSCR Misc. Symbols"))
+)

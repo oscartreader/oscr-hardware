@@ -1,0 +1,4 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C101,0402,1,0.1u,C1525
+J101,Header - CIC Header,1,Pin Header,C2935914
+U101,SOIC-8_3.9x4.9mm_P1.27mm,1,PIC12F629-xSN,

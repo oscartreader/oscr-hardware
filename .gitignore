@@ -1,0 +1,64 @@
+# For PCBs designed using KiCad: https://www.kicad.org/
+# Format documentation: https://kicad.org/help/file-formats/
+
+# Temporary files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups
+*.kicad_prl
+*.sch-bak
+*.kicad_pro.lck
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+
+# Netlist files (exported from Eeschema)
+*.net
+
+# Autorouter files (exported from Pcbnew)
+*.dsn
+*.ses
+
+# Misc
+*.old
+*.old.*
+*gerber/
+
+# Panels
+*_panel.pro
+*_panel.kicad_pro
+*_panel.kicad_dru
+*_panel.kicad_pcb
+*_panel-*.pro
+*_panel-*.kicad_pro
+*_panel-*.kicad_dru
+*_panel-*.kicad_pcb
+*-panel.pro
+*-panel.kicad_pro
+*-panel.kicad_dru
+*-panel.kicad_pcb
+
+# Ungrouped production files
+**/production/*.zip
+**/production/*.csv
+**/production/*.ipc
+**/production/backups/
+
+# HW5 production files go in the production subfolder
+/hardware-5/pcb/*/*.zip
+/hardware-5/pcb/*/*.csv
+/hardware-5/pcb/*/*.ipc
+
+# MacOS
+.DS_Store
+._*
+
+# ODS files
+.~lock*
+/.vs
